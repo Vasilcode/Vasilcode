@@ -1,16 +1,31 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Vasil</h1>
+<h3 align="center">Be or Fe, it does not matter.</h3>
 
-<!--
-**Vasilcode/Vasilcode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  🔨 Currently working on BeSolar project<br><br>
+  🌱 Currently learning Rust<br><br>
+  💬 Ask me about anything.
+</p>
 
-Here are some ideas to get you started:
+<h2 align="center">Connect with me</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://www.linkedin.com/in/vasil-trajkovski/">LinkedIn</a>
+  ·
+  <a>I do not have my own Website but soon...</a>
+</p>
+
+<h2 align="center">Skills and Tools</h2>
+
+<table align="center">
+  <tr>
+    <th>Languages</th>
+    <th>Frontend</th>
+    <th>Tools</th>
+  </tr>
+  <tr>
+    <td>Python · JavaScript</td>
+    <td>HTML · CSS · React</td>
+    <td>Git · Docker · Linux</td>
+  </tr>
+</table>
